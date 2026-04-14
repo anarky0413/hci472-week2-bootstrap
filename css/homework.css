@@ -1,0 +1,103 @@
+@charset "UTF-8";
+/* CSS Document*/
+
+html body{
+background-color: rgba(245,245,245,1.00);
+}
+.blue-col{
+    background-color: blue;
+    color: yellow;
+}
+
+.darkgreen-col{
+    background-color: rgb(16, 69, 36);
+    color: yellow;
+}
+
+.brown-col{
+    background-color: brown;
+    color: yellow;
+}
+
+.lato-light {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.bg-body-tertiary{
+    background-color: rgba(231, 225, 191,1.00)!important;
+}
+
+.nav-link{
+    color: rgb(80, 61, 13)!important;
+}
+
+.nav-link:hover{
+    color: rgb(255, 255, 255)!important;
+}
+
+.active{
+    color: rgb(255, 255, 255)!important;
+}
+
+h1 {
+  font-size: 2em;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.5em;
+  font-weight: 700;
+}
+
+p {
+  font-size: 1em;
+  font-weight: 400;
+}
+
+.footer-rub{
+text-align: center;
+}
+
+.btn-primary{
+    background-color: rgba(231, 225, 191,1.00);
+    border: 1px solid rgb(80, 61, 13);
+    color: rgb(80, 61, 13);
+    font-weight: 700;
+}
+
+.btn-primary:hover{
+    background-color: rgb(80, 61, 13);
+    border: 1px solid rgb(80, 61, 13);
+    color: rgba(231, 225, 191,1.00);
+}
+
+.carousel-padding {
+  padding-left: 125px;
+  padding-right: 125px;
+  padding-bottom: 3rem;
+}
+
+.carousel-text {
+  color: black;
+  font-size: 0.95em;
+}
+
+.carousel-arrow {
+  filter: invert(100%);
+}
+.carousel-item {
+  transition: transform 0.8s ease-in-out;
+}
